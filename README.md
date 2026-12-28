@@ -32,7 +32,7 @@ AI 工程師，專注把 LLM 應用做到正式上線：RAG、AI Agent，以及�
 ## 技術
 
 - **生成式 AI**：RAG、Rerank、Agent、MCP、LangChain、LangGraph
-- **機器學習**：NER、文本分類、推薦系統、PyTorch、Hugging Face
+- **機器學習**：SFT、DPO、NER、Text Classification、Recommendation Systems、PyTorch、Hugging Face
 - **雲端與部署**：AWS（ECS、Lambda、SageMaker、OpenSearch）、Terraform、Docker
 - **後端與資料**：Python、FastAPI、Django、PostgreSQL、Redis、Kafka、Elasticsearch
 - **AI 開發工具**：Claude Code（主力）、Antigravity、Codex

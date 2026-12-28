@@ -27,7 +27,7 @@ AI 工程師，專注把 LLM 應用做到正式上線：RAG、AI Agent，以及�
 | [nlp_multi-class_show](https://github.com/YENSTDi/nlp_multi-class_show) | 32 類中文文本分類，驗證準確度 98.33%（接案成果展示） |
 | [project-nlp-patent-similarity](https://github.com/YENSTDi/project-nlp-patent-similarity) | 以 BERT for Patents 比對專利相似度，找出疑似侵權案例 |
 
-工作上的專案屬於公司，程式碼不公開。
+工作上的專案屬於案主，程式碼不公開。
 
 ## 技術
 

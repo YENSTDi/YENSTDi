@@ -3,7 +3,7 @@
 AI 工程師，專注把 LLM 應用做到正式上線：RAG、AI Agent，以及背後的 AWS 雲端架構。
 目前在華電聯網擔任研發副理，負責智慧維運平台與 AI 維運模組。
 
-[個人網站](https://yenstdi.github.io) · [LinkedIn](https://www.linkedin.com/in/shou-chun-yen/) · [AWS 證照（Credly）](https://www.credly.com/users/ryan-yen.ebea7b60) · [完整履歷](https://github.com/YENSTDi/resume)
+[個人網站與完整履歷](https://yenstdi.github.io) · [LinkedIn](https://www.linkedin.com/in/shou-chun-yen/) · [AWS 證照（Credly）](https://www.credly.com/users/ryan-yen.ebea7b60)
 
 ## 做過的事
 
